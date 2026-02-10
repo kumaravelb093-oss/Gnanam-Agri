@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us — Gnanam Agri | Get In Touch</title>
+    <meta name="description"
+        content="Get in touch with Gnanam Agri. Contact us for partnerships, product inquiries, farm visits, or to join our mission for safe, sustainable agriculture.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+</head>
+
+<body>
+
+    <div class="page-loader">
+        <div class="loader-content"><svg class="loader-leaf" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                    d="M17,8C8,10 5.9,16.17 3.82,21.34L5.71,22L6.66,19.7C7.14,19.87 7.64,20 8,20C19,20 22,3 22,3C21,5 14,5.25 9,6.25C4,7.25 2,11.5 2,13.5C2,15.5 3.75,17.25 3.75,17.25C7,8 17,8 17,8Z" />
+            </svg></div>
+    </div>
+    <div class="nav-overlay"></div>
+
+    <nav class="navbar navbar--transparent">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="36" height="36">
+                    <path
+                        d="M17,8C8,10 5.9,16.17 3.82,21.34L5.71,22L6.66,19.7C7.14,19.87 7.64,20 8,20C19,20 22,3 22,3C21,5 14,5.25 9,6.25C4,7.25 2,11.5 2,13.5C2,15.5 3.75,17.25 3.75,17.25C7,8 17,8 17,8Z" />
+                </svg>
+                <div>Gnanam Agri<span>Nature. Purity. Life.</span></div>
+            </a>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="philosophy.html" class="nav-link">Philosophy</a>
+                <a href="practices.html" class="nav-link">Practices</a>
+                <a href="products.html" class="nav-link">Products</a>
+                <a href="impact.html" class="nav-link">Impact</a>
+                <a href="contact.html" class="nav-link nav-cta active">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ====== PAGE HERO ====== -->
+    <section class="page-hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?w=1920&q=80"
+                alt="Beautiful sunflower field stretching to the horizon under a warm golden sky">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-label">Contact Us</div>
+            <h1 class="hero-title">Let's Grow <em>Together</em></h1>
+            <p class="hero-subtitle">Whether you're a farmer, investor, partner, or supporter — we'd love to hear from
+                you. Join us in our mission.</p>
+        </div>
+    </section>
+
+    <!-- ====== CONTACT SECTION ====== -->
+    <section class="section">
+        <div class="container">
+            <div class="grid grid--2" style="gap: var(--space-2xl);">
+
+                <!-- Contact Form -->
+                <div class="reveal-left">
+                    <div class="section-label">Send a Message</div>
+                    <h2 class="section-title">We'd Love to Hear From You</h2>
+                    <p style="margin-bottom: var(--space-xl);">Fill out the form below and our team will get back to you
+                        within 24 hours. Whether it's a question, a partnership proposal, or simply a word of support —
+                        every message matters to us.</p>
+
+                    <form id="contact-form">
+                        <div class="grid grid--2">
+                            <div class="form-group">
+                                <label class="form-label" for="name">Full Name *</label>
+                                <input type="text" id="name" class="form-input" placeholder="Your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="email">Email Address *</label>
+                                <input type="email" id="email" class="form-input" placeholder="your@email.com" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="phone">Phone Number</label>
+                            <input type="tel" id="phone" class="form-input" placeholder="+91-XXXXX-XXXXX">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="subject">Subject *</label>
+                            <select id="subject" class="form-input" required>
+                                <option value="" disabled selected>Select a topic</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="products">Product Inquiry</option>
+                                <option value="partnership">Partnership / Collaboration</option>
+                                <option value="investment">Investment Opportunity</option>
+                                <option value="farmvisit">Farm Visit Request</option>
+                                <option value="media">Media / Press</option>
+                                <option value="careers">Careers</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="message">Your Message *</label>
+                            <textarea id="message" class="form-textarea" placeholder="Tell us how we can help..."
+                                required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn--green btn--large"
+                            style="width: 100%; justify-content: center;">
+                            Send Message
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="reveal-right">
+                    <div class="section-label">Get In Touch</div>
+                    <h2 class="section-title">Contact Information</h2>
+                    <p style="margin-bottom: var(--space-xl);">Reach out to us directly through any of these channels.
+                        We're always happy to connect with people who share our vision for a healthier world.</p>
+
+                    <div
+                        style="display: flex; flex-direction: column; gap: var(--space-md); margin-bottom: var(--space-xl);">
+                        <div class="contact-info-card">
+                            <div class="contact-info-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="contact-info-title">Our Location</div>
+                                <div class="contact-info-text">Gnanam Agri Farms<br>Tamil Nadu, India</div>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-card">
+                            <div class="contact-info-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                    <polyline points="22,6 12,13 2,6" />
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="contact-info-title">Email Us</div>
+                                <div class="contact-info-text"><a href="mailto:info@gnanamagri.com"
+                                        style="color: var(--color-leaf-green);">info@gnanamagri.com</a></div>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-card">
+                            <div class="contact-info-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="contact-info-title">Call Us</div>
+                                <div class="contact-info-text">+91-XXX-XXX-XXXX<br>Mon - Sat, 9 AM - 6 PM IST</div>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-card">
+                            <div class="contact-info-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <path d="M12 6v6l4 2" />
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="contact-info-title">Business Hours</div>
+                                <div class="contact-info-text">Monday – Saturday<br>9:00 AM – 6:00 PM IST</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Links -->
+                    <div>
+                        <h4
+                            style="font-size: var(--fs-small); font-weight: 600; letter-spacing: 1px; text-transform: uppercase; margin-bottom: var(--space-sm);">
+                            Follow Us</h4>
+                        <div class="footer-social" style="margin-top: 0;">
+                            <a href="#" aria-label="Facebook"
+                                style="border-color: var(--color-light-gray); color: var(--color-charcoal);"><svg
+                                    viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+                                </svg></a>
+                            <a href="#" aria-label="Instagram"
+                                style="border-color: var(--color-light-gray); color: var(--color-charcoal);"><svg
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" />
+                                    <circle cx="12" cy="12" r="5" />
+                                    <circle cx="17.5" cy="6.5" r="1.5" />
+                                </svg></a>
+                            <a href="#" aria-label="Twitter"
+                                style="border-color: var(--color-light-gray); color: var(--color-charcoal);"><svg
+                                    viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z" />
+                                </svg></a>
+                            <a href="#" aria-label="LinkedIn"
+                                style="border-color: var(--color-light-gray); color: var(--color-charcoal);"><svg
+                                    viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 6a2 2 0 100-4 2 2 0 000 4z" />
+                                </svg></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== MAP ====== -->
+    <section class="section section--cream" style="padding-top: 0;">
+        <div class="container">
+            <div class="map-container reveal">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3916.4!2d78.1!3d11.0!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTHCsDAwJzAwLjAiTiA3OMKwMDYnMDAuMCJF!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                    title="Gnanam Agri Location"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== COLLABORATION CTA ====== -->
+    <section class="section section--dark">
+        <div class="container">
+            <div class="text-center reveal">
+                <div class="section-label" style="justify-content: center; color: var(--color-gold);">Collaborate With
+                    Us</div>
+                <h2 class="section-title mx-auto" style="color: #fff;">Let's Build the Future of Agriculture Together
+                </h2>
+                <p class="section-subtitle mx-auto" style="color: var(--color-light-gray);">We're actively seeking
+                    partnerships with farmers, researchers, investors, and organizations who share our vision for safe,
+                    sustainable agriculture.</p>
+
+                <div class="grid grid--3 stagger-children" style="margin-top: var(--space-xl);">
+                    <div class="value-card">
+                        <div class="value-card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
+                                <circle cx="9" cy="7" r="4" />
+                                <path d="M23 21v-2a4 4 0 00-3-3.87" />
+                                <path d="M16 3.13a4 4 0 010 7.75" />
+                            </svg>
+                        </div>
+                        <h3 style="color: #fff;">For Farmers</h3>
+                        <p>Join our network and transition to safe, profitable farming. We provide training, resources,
+                            and guaranteed procurement.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="23 6 13.5 15.5 8.5 10.5 1 18" />
+                                <polyline points="17 6 23 6 23 12" />
+                            </svg>
+                        </div>
+                        <h3 style="color: #fff;">For Investors</h3>
+                        <p>Invest in the future of sustainable food. Our model combines strong returns with meaningful
+                            environmental and health impact.</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z" />
+                                <path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z" />
+                            </svg>
+                        </div>
+                        <h3 style="color: #fff;">For Researchers</h3>
+                        <p>Partner with us on groundbreaking agricultural research. Our farms are open laboratories for
+                            the science of safe food production.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">Gnanam <span>Agri</span></div>
+                    <p>Pioneering safe, sustainable agriculture for a disease-free future.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+                            </svg></a>
+                        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" />
+                                <circle cx="12" cy="12" r="5" />
+                                <circle cx="17.5" cy="6.5" r="1.5" />
+                            </svg></a>
+                        <a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z" />
+                            </svg></a>
+                        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 6a2 2 0 100-4 2 2 0 000 4z" />
+                            </svg></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="philosophy.html">Our Philosophy</a></li>
+                        <li><a href="practices.html">Our Practices</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="impact.html">Impact & Vision</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Research</a></li>
+                        <li><a href="#">Certifications</a></li>
+                        <li><a href="#">Partnerships</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Contact</h4>
+                    <ul class="footer-links">
+                        <li><a href="mailto:info@gnanamagri.com">info@gnanamagri.com</a></li>
+                        <li><a href="tel:+91-XXX-XXX-XXXX">+91-XXX-XXX-XXXX</a></li>
+                        <li><a href="#">Tamil Nadu, India</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Gnanam Agri. All rights reserved.</p>
+                <p>Crafted with 🌱 for a healthier planet.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
